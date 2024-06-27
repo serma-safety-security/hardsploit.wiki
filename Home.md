@@ -7,7 +7,7 @@
 3. [Help Wiring](https://github.com/serma-safety-security/hardsploit/wiki/Help-Wiring)
    * Signal helping wiring
    * Set custom value wiring LED
-4. [SPI module](https://gitlabs3.serma.com/serma_s3_iec/produits-s3/hardsploitv1-python/hardsploit/-/wikis/SPI-Module)
+4. [SPI module](https://github.com/serma-safety-security/hardsploit/wiki/SPI-Module)
    * SPI Class
    * SPI Interact
    * SPI Generic dump
