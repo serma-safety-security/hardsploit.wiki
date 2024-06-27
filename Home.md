@@ -23,7 +23,7 @@
    * UART Reading
    * UART Write
    * UART Info
-7. [SWD module](https://gitlabs3.serma.com/serma_s3_iec/produits-s3/hardsploitv1-python/hardsploit/-/wikis/SWD-module)
+7. [SWD module](https://github.com/serma-safety-security/hardsploit/wiki/SWD-module)
    * Prerequisites
    * SWD Class
    * SWD Read
