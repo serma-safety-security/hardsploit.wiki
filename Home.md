@@ -4,7 +4,7 @@
    * Get hardware & software version of the board
 2. [Firmware](https://github.com/serma-safety-security/hardsploit/wiki/Firmaware)
    * Upload firmware in FPGA
-3. [Help Wiring](https://gitlabs3.serma.com/serma_s3_iec/produits-s3/hardsploitv1-python/hardsploit/-/wikis/Help-Wiring)
+3. [Help Wiring](https://github.com/serma-safety-security/hardsploit/wiki/Help-Wiring)
    * Signal helping wiring
    * Set custom value wiring LED
 4. [SPI module](https://gitlabs3.serma.com/serma_s3_iec/produits-s3/hardsploitv1-python/hardsploit/-/wikis/SPI-Module)
