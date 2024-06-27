@@ -18,7 +18,7 @@
    * I2C Interact
    * I2C Generic dump
    * I2C Generic import
-6. [UART module](https://gitlabs3.serma.com/serma_s3_iec/produits-s3/hardsploitv1-python/hardsploit/-/wikis/UART-module)
+6. [UART module](https://github.com/serma-safety-security/hardsploit/wiki/UART-module)
    * UART Class
    * UART Reading
    * UART Write
