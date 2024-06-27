@@ -1,6 +1,6 @@
 # 
 
-1. [Version](https://gitlabs3.serma.com/serma_s3_iec/produits-s3/hardsploitv1-python/hardsploit/-/wikis/Version)
+1. [Version](https://github.com/serma-safety-security/hardsploit/wiki/Version)
    * Get hardware & software version of the board
 2. [Firmware](https://gitlabs3.serma.com/serma_s3_iec/produits-s3/hardsploitv1-python/hardsploit/-/wikis/Firmware)
    * Upload firmware in FPGA
