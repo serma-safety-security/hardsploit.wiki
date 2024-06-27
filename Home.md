@@ -12,7 +12,7 @@
    * SPI Interact
    * SPI Generic dump
    * SPI Generic import
-5. [I2C module](https://gitlabs3.serma.com/serma_s3_iec/produits-s3/hardsploitv1-python/hardsploit/-/wikis/I2C-Module)
+5. [I2C module](https://github.com/serma-safety-security/hardsploit/wiki/I2C-Module)
    * I2C Class
    * I2C Scan
    * I2C Interact
