@@ -30,6 +30,6 @@
    * SWD Write
    * SWD Infos
    * SWD Erase
-8. [Exemples](https://gitlabs3.serma.com/serma_s3_iec/produits-s3/hardsploitv1-python/hardsploit/-/tree/t.alar/examples?ref_type=heads)
+8. [Exemples](https://github.com/serma-safety-security/hardsploit/tree/main/examples)
 
-   You can find many exemples [here](https://gitlabs3.serma.com/serma_s3_iec/produits-s3/hardsploitv1-python/hardsploit/-/tree/t.alar/examples?ref_type=heads)
+   You can find many exemples [here](https://github.com/serma-safety-security/hardsploit/tree/main/examples)
